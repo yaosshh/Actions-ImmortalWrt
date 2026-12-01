@@ -3,6 +3,7 @@ set -euo pipefail
 
 # 拉取第三方软件包，供后续 feeds 安装和 Kconfig 扫描使用。
 git clone --depth=1 https://github.com/vernesong/OpenClash.git package/OpenClash
+git clone --depth=1 https://github.com/nikkinikki-org/OpenWrt-nikki.git package/OpenWrt-nikki
 git clone --depth=1 https://github.com/jerrykuku/luci-theme-argon.git package/luci-theme-argon
 git clone --depth=1 https://github.com/jerrykuku/luci-app-argon-config.git package/luci-app-argon-config
 
